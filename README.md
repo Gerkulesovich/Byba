@@ -4,7 +4,7 @@
 
 # Byba
 
-**Мрачный воксельный survival о костре, который нельзя дать погасить.**
+**Выживание в тёмном лесу. Всё, что может помочь тебе пережить ночь, - это костёр.**
 
 [![Скачать установщик](https://img.shields.io/badge/Скачать_установщик-BybaSetup.exe-2ea44f?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Gerkulesovich/Byba/releases/latest/download/BybaSetup.exe)
 
