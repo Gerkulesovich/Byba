@@ -3,7 +3,7 @@
 ; Expects the ready Windows build in ..\game (Byba.exe, Byba_Data, UnityPlayer.dll, ...).
 
 #define MyAppName "Byba"
-#define MyAppVersion "1.0.6"
+#define MyAppVersion "1.0.7"
 #define MyAppPublisher "Gerkulesovich"
 #define MyAppURL "https://github.com/Gerkulesovich/Byba"
 #define MyAppExeName "Byba.exe"
