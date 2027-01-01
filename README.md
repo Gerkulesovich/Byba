@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/main_menu.png" alt="Byba — главное меню" width="100%">
+<img src="assets/main_menu_105.png" alt="Byba — главное меню" width="100%">
 
 # Byba
 
